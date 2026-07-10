@@ -1,0 +1,13 @@
+# Secrets and local application data
+.env
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / frontend build output
+ai-interviewer/node_modules/
+ai-interviewer/dist/
