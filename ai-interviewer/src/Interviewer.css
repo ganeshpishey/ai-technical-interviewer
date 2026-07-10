@@ -1,0 +1,269 @@
+/* ==========================================================================
+   1. GLOBAL RESET & BASE LAYOUT
+   ========================================================================== */
+body {
+  margin: 0;
+  background-color: #f8fafc; /* [cite: 51] */
+  font-family: 'Inter', sans-serif; /* [cite: 51] */
+  color: #334155; /* [cite: 51] */
+  display: flex; /* [cite: 51] */
+  justify-content: center; /* [cite: 51] */
+  min-height: 100vh; /* [cite: 51] */
+}
+
+/* Master Grid Wrapper: Fluidly resizes depending on active view configurations */
+.container {
+  background-color: #ffffff; /*  */
+  width: 95%;
+  max-width: 1100px; /* Expanded from 600px to sit complex comparative tables */
+  margin: 40px auto; /*  */
+  padding: 40px; /*  */
+  border-radius: 20px; /*  */
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08); /* [cite: 53] */
+  box-sizing: border-box;
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: 800; /* [cite: 54] */
+  color: #1e293b; /* [cite: 54] */
+  margin-bottom: 30px; /* [cite: 54] */
+  letter-spacing: -1px; /* [cite: 54] */
+  text-align: center;
+}
+
+/* ==========================================================================
+   2. RECRUITER MODE PANEL (COPILOT INGESTION)
+   ========================================================================== */
+.recruiter-panel {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.upload-box {
+  width: 100%; /* [cite: 54] */
+  padding: 30px;
+  border: 2px dashed #cbd5e0; /* [cite: 54] */
+  border-radius: 12px; /* [cite: 55] */
+  background-color: #f1f5f9; /* [cite: 55] */
+  box-sizing: border-box;
+  margin-bottom: 25px;
+}
+
+.upload-box h3 {
+  margin-top: 0;
+  color: #1e293b;
+  font-size: 1.15rem;
+}
+
+/* Unified Job Description Specification Entry Wrapper */
+.upload-box textarea.transcript-box {
+  width: 100% !important;
+  min-height: 120px;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #cbd5e0;
+  font-size: 1rem;
+  color: #334155;
+  resize: vertical;
+  box-sizing: border-box;
+  text-align: left;
+  display: block;
+}
+
+.upload-box input[type="file"] {
+  display: block;
+  margin: 15px 0;
+  font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   3. SYSTEM COPILOT LEADERBOARD TABLE
+   ========================================================================== */
+.result-box {
+  width: 100%; /* [cite: 67] */
+  border: 1px solid #e2e8f0;
+  padding: 30px; /* [cite: 67] */
+  border-radius: 16px; /* [cite: 67] */
+  background: #ffffff;
+  color: #334155;
+  margin-top: 30px; /* [cite: 67] */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+}
+
+.result-box h2 {
+  font-size: 1.5rem;
+  color: #0f172a;
+  margin-top: 0;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th {
+  background-color: #f8fafc;
+  color: #64748b;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+th, td {
+  padding: 14px 16px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+tr:hover td {
+  background-color: #f8fafc;
+}
+
+/* ==========================================================================
+   4. INTERVIEW MODE COMPONENT VIEWPORTS
+   ========================================================================== */
+.interview-session-panel {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ai-section {
+  width: 100%; /* [cite: 56] */
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%); /* [cite: 56] */
+  padding: 30px; /* [cite: 56] */
+  border-radius: 16px; /* [cite: 56] */
+  margin-bottom: 25px; /* [cite: 57] */
+  border: 1px solid #bfdbfe; /* [cite: 57] */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); /* [cite: 57] */
+  box-sizing: border-box;
+}
+
+.question-text {
+  font-size: 1.35rem; /* [cite: 57] */
+  font-weight: 700; /* [cite: 58] */
+  color: #1e3a8a; /* [cite: 58] */
+  line-height: 1.4; /* [cite: 58] */
+  margin-bottom: 15px; /* [cite: 58] */
+}
+
+.user-section {
+  width: 100%; /* [cite: 59] */
+  padding: 25px; /* [cite: 59] */
+  background: white; /* [cite: 59] */
+  border: 1px solid #e2e8f0; /* [cite: 59] */
+  border-radius: 16px; /* [cite: 59] */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05); /* [cite: 59] */
+  box-sizing: border-box;
+}
+
+/* Text Container Box for Active Captures */
+.user-section .transcript-box {
+  width: 100%; /* [cite: 60] */
+  min-height: 100px;
+  background: #f8fafc; /* [cite: 60] */
+  padding: 20px; /* [cite: 60] */
+  border-radius: 10px; /* [cite: 60] */
+  margin-bottom: 20px; /* [cite: 60] */
+  border: 1px solid #e2e8f0; /* [cite: 60] */
+  font-size: 1.1rem; /* [cite: 61] */
+  color: #334155; /* [cite: 61] */
+  text-align: left;
+  display: block;
+  box-sizing: border-box;
+}
+
+/* ==========================================================================
+   5. BUTTON CODES & ACTION TARGET DESIGNATORS
+   ========================================================================== */
+.button-group {
+  display: flex; /* [cite: 62] */
+  gap: 15px; /* [cite: 62] */
+  justify-content: center; /* [cite: 62] */
+  flex-wrap: wrap; /* [cite: 62] */
+}
+
+.btn {
+  padding: 12px 28px; /* [cite: 62] */
+  border: none; /* [cite: 62] */
+  border-radius: 10px; /* [cite: 62] */
+  cursor: pointer; /* [cite: 62] */
+  font-weight: 700; /* [cite: 62] */
+  font-size: 1rem; /* [cite: 62] */
+  transition: transform 0.1s, background-color 0.2s; /* [cite: 62] */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* [cite: 63] */
+}
+
+.btn:active {
+  transform: scale(0.98); /* [cite: 63] */
+}
+
+.btn-record { background-color: #10b981; color: white; } /* [cite: 63] */
+.btn-record:hover { background-color: #059669; }
+
+.btn-stop { background-color: #ef4444; color: white; } /* [cite: 63, 64] */
+.btn-stop:hover { background-color: #dc2626; }
+
+.btn-submit { background-color: #3b82f6; color: white; } /* [cite: 64] */
+.btn-submit:hover { background-color: #2563eb; }
+
+.btn-end {
+  background-color: #475569; /* [cite: 64] */
+  color: white; /* [cite: 64] */
+  width: 100%; /* [cite: 64] */
+  margin-top: 20px; /* [cite: 65] */
+}
+.btn-end:hover { background-color: #334155; }
+
+.btn-replay {
+  background: white; /* [cite: 65] */
+  color: #1e293b; /* [cite: 65] */
+  border: 1px solid #cbd5e0; /* #cbd5e0 [cite: 65] */
+  font-size: 0.9rem; /* [cite: 65] */
+  padding: 8px 16px; /* [cite: 66] */
+  margin-top: 10px; /* [cite: 66] */
+  box-shadow: none; /* [cite: 66] */
+}
+.btn-replay:hover { background: #f1f5f9; }
+
+.btn-restart { background-color: #0f172a; color: white; margin-top: 20px; } /* [cite: 66] */
+.btn-restart:hover { background-color: #1e293b; }
+
+/* ==========================================================================
+   6. INDICATORS & SPECIAL UTILITY WIDGET BLOCKS
+   ========================================================================== */
+.processing-text { color: #4f46e5; font-weight: 600; margin-top: 10px; text-align: center; } /* [cite: 58] */
+
+.live-indicator {
+  margin-top: 15px; /* [cite: 67] */
+  color: #ef4444; /* [cite: 67] */
+  font-weight: 800; /* [cite: 68] */
+  display: flex; /* [cite: 68] */
+  align-items: center; /* [cite: 68] */
+  justify-content: center; /* [cite: 68] */
+  gap: 8px; /* [cite: 68] */
+  animation: pulse 1.5s infinite; /* [cite: 68] */
+}
+
+.live-indicator::before {
+  content: ''; /* [cite: 69] */
+  width: 10px; /* [cite: 69] */
+  height: 10px; /* [cite: 69] */
+  background: #ef4444; /* [cite: 69] */
+  border-radius: 50%; /* [cite: 69] */
+}
+
+@keyframes pulse {
+  0% { opacity: 1; } /* [cite: 69] */
+  50% { opacity: 0.5; } /* [cite: 69] */
+  100% { opacity: 1; } /* [cite: 69] */
+}
